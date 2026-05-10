@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-Demo演示链路</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">演示链路</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html" class="active">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>演示</span><span>/</span><span>Demo演示链路</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">Demo演示链路</div>
+          <div class="muted">以销售缺货驱动采购补货，再联动库存恢复，展示 ERP 主业务闭环。</div>
+        </div>
+        <div class="toolbar"><a class="btn ghost" href="profile.html">张三 / 销售主管</a><a class="btn ghost" href="login.html">退出登录</a></div>
+      </div>
+      <section class="panel"><div class="record-list"><div class="record-item"><div class="record-item-title">1. 新建销售订单</div><div class="record-item-desc">从销售模块录入订单，发现商品库存不足。</div></div><div class="record-item"><div class="record-item-title">2. 触发采购申请</div><div class="record-item-desc">系统根据缺货信息生成采购申请，进入审批流程。</div></div><div class="record-item"><div class="record-item-title">3. 下发采购并收货</div><div class="record-item-desc">采购订单下发供应商，到货后完成收货与异常处理。</div></div><div class="record-item"><div class="record-item-title">4. 库存恢复与销售履约</div><div class="record-item-desc">库存恢复后继续出库，完成销售履约闭环。</div></div></div><div class="actions" style="margin-top:14px"><a class="btn secondary" href="sales-create.html">从销售开始演示</a><a class="btn primary" href="purchase-request-create.html">从采购补货开始演示</a></div></section>
+    </main>
+  </div>
+</body>
+</html>

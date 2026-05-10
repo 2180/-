@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-库存预警</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">库存管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <div class="nav-group">
+          <div class="nav-parent active">库存管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="inventory.html">库存总览</a>
+            <a href="inventory-by-warehouse.html">仓库汇总</a>
+            <a href="inventory-warning.html" class="active">库存预警</a>
+            <a href="inventory-flow-detail.html">库存流水</a>
+            <a href="inventory-freeze-records.html">冻结记录</a>
+            <a href="inventory-transfer-list.html">调拨任务</a>
+            <a href="inventory-adjust-list.html">调整任务</a>
+            <a href="inventory-count-list.html">盘点任务</a>
+          </div>
+        </div>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>库存管理</span><span>/</span><span>库存预警</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">库存预警</div>
+          <div class="muted">集中查看低库存商品、影响业务订单和建议补货动作。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div class="section-title">预警列表</div>
+          <div class="muted">共 36 条库存预警</div>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>商品</th>
+              <th>仓库</th>
+              <th>现有库存</th>
+              <th>安全库存</th>
+              <th>业务影响</th>
+              <th>建议动作</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>A商品</td>
+              <td>华东仓</td>
+              <td>12</td>
+              <td>30</td>
+              <td><span class="status s-reject">影响销售</span></td>
+              <td>转采购申请</td>
+              <td><a class="link" href="inventory-warning-convert.html">转采购</a></td>
+            </tr>
+            <tr>
+              <td>H商品</td>
+              <td>上海仓</td>
+              <td>18</td>
+              <td>40</td>
+              <td><span class="status s-pending">影响调拨</span></td>
+              <td>仓间调拨</td>
+              <td><a class="link" href="inventory-transfer-create.html">发起调拨</a></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="actions" style="margin-top:14px">
+          <a class="btn secondary" href="inventory.html">返回库存总览</a>
+          <a class="btn primary" href="inventory-warning-convert.html">转采购申请</a>
+          <a class="btn primary" href="inventory-transfer-create.html">发起调拨</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

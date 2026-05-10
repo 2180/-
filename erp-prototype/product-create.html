@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-新建商品</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">商品管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html" class="active">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+        <a href="sitemap.html">总导航页</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>商品管理</span><span>/</span><span>新建商品</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">新建商品</div>
+          <div class="muted">录入商品编码、分类、价格、库存策略和供应信息，支持后续销售/采购/库存联动。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="product-master.html">返回商品列表</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">基础资料</div><div class="muted">商品主数据</div></div>
+        <div class="grid grid-4">
+          <div class="field"><label>商品编码</label><input class="input" value="P10031" /></div>
+          <div class="field"><label>商品名称</label><input class="input" value="商超家庭装纸巾" /></div>
+          <div class="field"><label>商品分类</label><input class="input" value="成品 / 日用品" /></div>
+          <div class="field"><label>品牌</label><input class="input" value="自有品牌" /></div>
+          <div class="field"><label>规格</label><input class="input" value="24包 / 箱" /></div>
+          <div class="field"><label>单位</label><input class="input" value="箱" /></div>
+          <div class="field"><label>条码</label><input class="input" value="6901234567890" /></div>
+          <div class="field"><label>状态</label><input class="input" value="启用" /></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">价格与库存策略</div><div class="muted">经营属性</div></div>
+        <div class="grid grid-4">
+          <div class="field"><label>标准销售价</label><input class="input" value="128" /></div>
+          <div class="field"><label>采购参考价</label><input class="input" value="92" /></div>
+          <div class="field"><label>安全库存</label><input class="input" value="120" /></div>
+          <div class="field"><label>预警阈值</label><input class="input" value="80" /></div>
+          <div class="field"><label>默认仓库</label><input class="input" value="华东成品仓" /></div>
+          <div class="field"><label>保质期天数</label><input class="input" value="730" /></div>
+          <div class="field"><label>是否序列号管理</label><input class="input" value="否" /></div>
+          <div class="field"><label>是否参与促销</label><input class="input" value="是" /></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">供应与备注</div><div class="muted">采购协同</div></div>
+        <div class="grid grid-3">
+          <div class="field"><label>默认供应商</label><input class="input" value="杭州恒远纸品有限公司" /></div>
+          <div class="field"><label>最小起订量</label><input class="input" value="40" /></div>
+          <div class="field"><label>采购提前期</label><input class="input" value="5天" /></div>
+        </div>
+        <div class="note info" style="margin-top:14px">保存后可进一步配置价格策略、库存关联、导入映射和上下架渠道。</div>
+        <div class="actions" style="margin-top:14px">
+          <a class="btn secondary" href="product-master.html">取消</a>
+          <a class="btn ghost" href="product-import-result.html">预览导入模板</a>
+          <a class="btn secondary" href="product-edit.html">保存草稿</a>
+          <a class="btn primary" href="product-detail.html">保存并查看详情</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

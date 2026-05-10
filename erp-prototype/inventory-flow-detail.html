@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-库存流水详情</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">库存管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <div class="nav-group">
+          <div class="nav-parent active">库存管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="inventory.html">库存总览</a>
+            <a href="inventory-by-warehouse.html">仓库汇总</a>
+            <a href="inventory-warning.html">库存预警</a>
+            <a href="inventory-flow-detail.html" class="active">库存流水</a>
+            <a href="inventory-freeze-records.html">冻结记录</a>
+            <a href="inventory-transfer-list.html">调拨任务</a>
+            <a href="inventory-adjust-list.html">调整任务</a>
+            <a href="inventory-count-list.html">盘点任务</a>
+          </div>
+        </div>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>库存管理</span><span>/</span><span>库存流水详情</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">库存流水详情</div>
+          <div class="muted">统一追踪库存变化来源、变动结果、责任人和关联业务单据，便于审计与回溯。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+      <section class="panel">
+        <div class="detail-header">
+          <div class="detail-title">
+            <div><strong style="font-size:20px">P10002 / B商品</strong><span class="muted"> / 上海仓库存流水</span></div>
+            <div class="detail-tags">
+              <span class="status s-pass">存在采购入库</span>
+              <span class="status s-pass">存在销售出库</span>
+              <span class="status s-pending">需要持续补货</span>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="btn secondary" href="sales-detail.html">查看影响销售</a>
+            <a class="btn secondary" href="purchase-detail.html">查看补货采购</a>
+            <a class="btn primary" href="demo-flow.html">查看链路</a>
+          </div>
+        </div>
+      </section>
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">库存流水明细</div></div>
+        <table>
+          <thead>
+            <tr>
+              <th>时间</th>
+              <th>业务类型</th>
+              <th>单据编号</th>
+              <th>变动前</th>
+              <th>变动数量</th>
+              <th>变动后</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>2026-05-06 18:21</td><td>采购入库</td><td>RK250001</td><td>12</td><td>+20</td><td>32</td><td><a class="link" href="purchase-detail.html">来源采购</a></td></tr>
+            <tr><td>2026-05-06 19:10</td><td>销售出库</td><td>CK250001</td><td>32</td><td>-20</td><td>12</td><td><a class="link" href="sales-outbound-detail.html">查看出库</a></td></tr>
+            <tr><td>2026-05-06 19:15</td><td>库存冻结</td><td>DJ250007</td><td>12</td><td>-10</td><td>2</td><td><a class="link" href="inventory-freeze-records.html">查看冻结</a></td></tr>
+          </tbody>
+        </table>
+        <div class="actions" style="margin-top:14px"><a class="btn secondary" href="inventory-detail.html">返回库存详情</a><a class="btn primary" href="sales-outbound-detail.html">查看销售出库</a><a class="btn primary" href="purchase-detail.html">查看采购来源</a></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

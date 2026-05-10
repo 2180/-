@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-销售管理</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">销售管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <div class="nav-group">
+          <div class="nav-parent active">销售管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="sales.html" class="active">销售总览</a>
+            <a href="sales-orders-list.html">销售订单列表</a>
+            <a href="sales-outbound-list.html">出库任务</a>
+            <a href="sales-shortage-list.html">缺货订单</a>
+            <a href="sales-records.html">历史订单</a>
+          </div>
+        </div>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>首页</span><span>/</span><span>销售管理</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">销售管理</div>
+          <div class="muted">统一查看销售订单、履约状态、缺货影响和跨部门协同进度。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+
+      <section class="panel overview-section">
+        <div class="panel-head">
+          <div class="section-title">销售执行概览</div>
+          <div class="muted">更新时间：2026-05-08 19:40</div>
+        </div>
+        <div class="kpi-strip">
+          <div class="card stat-card"><div class="muted">今日新增订单</div><div class="metric">28</div><div class="helper">草稿 4 / 已提交 24</div></div>
+          <div class="card stat-card"><div class="muted">待审批订单</div><div class="metric">5</div><div class="helper">超时审批 2 / 金额超限 1</div></div>
+          <div class="card stat-card"><div class="muted">待出库订单</div><div class="metric">28</div><div class="helper">部分出库 9 / 已配货 11</div></div>
+          <div class="card stat-card"><div class="muted">缺货影响订单</div><div class="metric">9</div><div class="helper">涉及 14 个 SKU / 需采购补货</div></div>
+        </div>
+      </section>
+
+      <div class="grid dashboard-grid two-col">
+        <section class="panel list-section">
+          <div class="list-head">
+            <div>
+              <div class="section-title">销售总览</div>
+              <div class="muted">支持按订单、客户、审批、履约、缺货状态筛选，贴近日常查单逻辑。</div>
+            </div>
+            <div class="list-meta"><span class="tag">在途订单 53</span><span class="tag">今日待跟进 12</span></div>
+          </div>
+          <div class="filter-panel">
+            <div class="filter-grid">
+              <div class="field"><label>订单编号</label><input class="input" value="SO250001" /></div>
+              <div class="field"><label>客户名称</label><input class="input" value="XX贸易公司" /></div>
+              <div class="field"><label>订单状态</label><input class="input" value="待出库" /></div>
+              <div class="field"><label>审批状态</label><input class="input" value="审批通过" /></div>
+              <div class="field"><label>下单日期</label><div class="date-control"><div class="date-range"><div><div class="value">2026-05-01 ~ 2026-05-08</div></div><div class="icon">📅</div></div></div></div>
+            </div>
+            <div class="filter-actions">
+              <div class="left">
+                <a class="btn secondary" href="sales.html">重置筛选</a>
+                <a class="btn ghost" href="sales-records.html">历史订单</a>
+                <a class="btn ghost" href="reports.html">销售分析</a>
+              </div>
+              <div class="right">
+                <a class="btn secondary" href="sales-orders-list.html">查看完整列表</a>
+                <a class="btn primary" href="sales-create.html">新建销售订单</a>
+              </div>
+            </div>
+          </div>
+          <table style="margin-top:14px">
+            <thead><tr><th>订单编号</th><th>客户名称</th><th>金额</th><th>订单状态</th><th>审批状态</th><th>出库状态</th><th>缺货状态</th><th>操作</th></tr></thead>
+            <tbody>
+              <tr><td>SO250001</td><td>XX贸易公司</td><td>¥12,000</td><td><span class="status s-pass">待出库</span></td><td><span class="status s-pass">审批通过</span></td><td><span class="status s-part">部分出库</span></td><td><span class="status s-reject">缺货待补</span></td><td><a class="link" href="sales-detail.html">详情</a> / <a class="link" href="sales-outbound-detail.html">出库</a> / <a class="link" href="purchase-request-create.html">采购建议</a></td></tr>
+              <tr><td>SO250018</td><td>华东商贸</td><td>¥86,400</td><td><span class="status s-pending">待审批</span></td><td><span class="status s-pending">待审批</span></td><td><span class="status s-draft">未出库</span></td><td><span class="status s-done">库存充足</span></td><td><a class="link" href="sales-detail.html">详情</a> / <a class="link" href="approval.html">处理审批</a> / <a class="link" href="customer-master.html">客户信息</a></td></tr>
+              <tr><td>SO250026</td><td>北方零售</td><td>¥24,600</td><td><span class="status s-part">部分出库</span></td><td><span class="status s-pass">审批通过</span></td><td><span class="status s-pass">待配货</span></td><td><span class="status s-pending">部分缺货</span></td><td><a class="link" href="sales-detail.html">详情</a> / <a class="link" href="sales-shortage-list.html">缺货跟进</a> / <a class="link" href="purchase.html">联动采购</a></td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="content-stack side-section">
+          <section class="panel"><div class="panel-head"><div><div class="section-title">销售风险提醒</div><div class="muted">优先暴露影响成交和履约的异常。</div></div></div><div class="risk-list"><div class="risk-item"><div><strong>订单 SO250001 存在缺货</strong><div class="helper">B商品缺口 18 件，已影响客户交付时间，建议立即补货。</div></div><a class="btn ghost" href="purchase-request-create.html">去补货</a></div><div class="risk-item"><div><strong>订单 SO250018 审批超时</strong><div class="helper">已等待 1.5 小时，若不及时审批将延后出库排程。</div></div><a class="btn ghost" href="approval.html">去审批</a></div><div class="risk-item"><div><strong>客户授信接近上限</strong><div class="helper">华东商贸本月累计下单金额较高，建议结合授信额度做复核。</div></div><a class="btn ghost" href="customer-master.html">查看客户</a></div></div></section>
+          <section class="panel"><div class="panel-head"><div><div class="section-title">协同入口</div><div class="muted">销售不是孤立单据，要与库存、采购、客户联动。</div></div></div><div class="quick-grid"><a class="quick-entry" href="sales-outbound-list.html"><strong>出库任务</strong><span>查看待出库、部分出库和异常出库任务。</span></a><a class="quick-entry" href="sales-shortage-list.html"><strong>缺货订单</strong><span>聚合受库存影响的销售订单与缺口信息。</span></a><a class="quick-entry" href="customer-master.html"><strong>客户档案</strong><span>查看授信、联系人、价格策略和历史交易。</span></a><a class="quick-entry" href="reports.html"><strong>销售分析</strong><span>按客户、商品、区域查看订单与成交情况。</span></a></div></section>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-缺货订单</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">销售管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <div class="nav-group">
+          <div class="nav-parent active">销售管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="sales.html">销售总览</a>
+            <a href="sales-orders-list.html">销售订单列表</a>
+            <a href="sales-outbound-list.html">出库任务</a>
+            <a href="sales-shortage-list.html" class="active">缺货订单</a>
+            <a href="sales-records.html">历史订单</a>
+          </div>
+        </div>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>销售管理</span><span>/</span><span>缺货订单</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">缺货订单</div>
+          <div class="muted">聚合受库存影响的订单、缺口数量和建议补货动作。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+      <section class="panel">
+        <table>
+          <thead>
+            <tr>
+              <th>订单编号</th>
+              <th>客户名称</th>
+              <th>缺货商品</th>
+              <th>缺口数量</th>
+              <th>影响程度</th>
+              <th>建议动作</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>SO250001</td>
+              <td>XX贸易公司</td>
+              <td>B商品</td>
+              <td>18</td>
+              <td><span class="status s-reject">高</span></td>
+              <td>转采购申请</td>
+              <td><a class="link" href="purchase-request-create.html">去补货</a></td>
+            </tr>
+            <tr>
+              <td>SO250026</td>
+              <td>北方零售</td>
+              <td>H商品</td>
+              <td>12</td>
+              <td><span class="status s-pending">中</span></td>
+              <td>仓间调拨</td>
+              <td><a class="link" href="inventory-transfer-create.html">发起调拨</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

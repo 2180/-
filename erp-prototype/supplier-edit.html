@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-编辑供应商</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">供应商管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html" class="active">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+        <a href="sitemap.html">总导航页</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>供应商管理</span><span>/</span><span>编辑供应商</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">编辑供应商</div>
+          <div class="muted">维护供应商联系人、账期、主营品类、地址和合作状态。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="supplier-detail.html">取消编辑</a>
+          <a class="btn primary" href="supplier-detail.html">保存变更</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="grid grid-4">
+          <div class="field"><label>供应商编码</label><input class="input" value="S00009" /></div>
+          <div class="field"><label>供应商名称</label><input class="input" value="杭州恒远纸品有限公司" /></div>
+          <div class="field"><label>合作状态</label><input class="input" value="正常供货" /></div>
+          <div class="field"><label>主营品类</label><input class="input" value="纸品 / 包装辅料" /></div>
+          <div class="field"><label>联系人</label><input class="input" value="李经理" /></div>
+          <div class="field"><label>联系电话</label><input class="input" value="13900004567" /></div>
+          <div class="field"><label>结算方式</label><input class="input" value="月结45天" /></div>
+          <div class="field"><label>平均交期</label><input class="input" value="4.2天" /></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="grid grid-3">
+          <div class="field"><label>所属区域</label><input class="input" value="华东" /></div>
+          <div class="field"><label>采购负责人</label><input class="input" value="李四" /></div>
+          <div class="field"><label>准时到货率</label><input class="input" value="96%" /></div>
+        </div>
+        <div class="field" style="margin-top:14px"><label>公司地址</label><input class="input" value="杭州市余杭区仓前街道文一西路1688号" /></div>
+        <div class="note success" style="margin-top:14px">供应商资料更新后，将影响采购建议、默认带出供应商、收货异常处理与绩效分析。</div>
+        <div class="actions" style="margin-top:14px">
+          <a class="btn secondary" href="supplier-master.html">返回供应商列表</a>
+          <a class="btn ghost" href="purchase-orders-list.html">查看采购订单</a>
+          <a class="btn primary" href="supplier-detail.html">保存并查看详情</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

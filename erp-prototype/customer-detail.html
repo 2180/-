@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-客户详情</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">客户管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html" class="active">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+        <a href="sitemap.html">总导航页</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>客户管理</span><span>/</span><span>客户详情</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">客户详情</div>
+          <div class="muted">查看客户档案、信用额度、最近订单、回款表现和跟进状态。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="customer-master.html">返回客户列表</a>
+          <a class="btn primary" href="customer-edit.html">编辑客户</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="detail-header">
+          <div class="detail-title">
+            <div class="section-title">华东联合商贸有限公司</div>
+            <div class="detail-tags">
+              <span class="tag">重点客户</span>
+              <span class="tag">华东区域</span>
+              <span class="status s-done">合作中</span>
+            </div>
+          </div>
+        </div>
+        <div class="detail-meta-grid" style="margin-top:16px">
+          <div class="detail-meta-item"><div class="muted">信用额度</div><div class="metric">¥300万</div></div>
+          <div class="detail-meta-item"><div class="muted">本月销售额</div><div class="metric">¥86万</div></div>
+          <div class="detail-meta-item"><div class="muted">未回款</div><div class="metric">¥24万</div></div>
+          <div class="detail-meta-item"><div class="muted">近30天下单</div><div class="metric">12单</div></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="detail-split">
+          <div class="content-stack">
+            <div class="data-points">
+              <div class="data-point"><div><div class="name">客户编码</div><div class="desc">主数据唯一标识</div></div><div class="value">C00018</div></div>
+              <div class="data-point"><div><div class="name">联系人 / 电话</div><div class="desc">销售与售后统一联系窗口</div></div><div class="value">王经理 / 13800001234</div></div>
+              <div class="data-point"><div><div class="name">结算方式</div><div class="desc">用于带入销售订单和回款计划</div></div><div class="value">月结 30 天</div></div>
+              <div class="data-point"><div><div class="name">配送地址</div><div class="desc">默认收货地址</div></div><div class="value">上海市闵行区申滨路 88 号</div></div>
+              <div class="data-point"><div><div class="name">客户等级</div><div class="desc">关联报价政策与重点服务策略</div></div><div class="value">A 级</div></div>
+            </div>
+          </div>
+          <div class="detail-side">
+            <div class="card">
+              <strong>最近业务</strong>
+              <div class="timeline">
+                <div class="item"><div class="record-item-title">销售订单 SO250118</div><div class="record-item-meta">昨天 16:20 · 金额 ¥128,000</div></div>
+                <div class="item"><div class="record-item-title">回款登记 RK250052</div><div class="record-item-meta">05-08 11:05 · 金额 ¥60,000</div></div>
+                <div class="item"><div class="record-item-title">客户拜访记录</div><div class="record-item-meta">05-06 14:00 · 跟进人：张三</div></div>
+              </div>
+            </div>
+            <div class="card">
+              <strong>风险提示</strong>
+              <div class="note info" style="margin-top:10px">近 7 天存在 1 笔超信用额度预警，提交销售单时建议触发审批。</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

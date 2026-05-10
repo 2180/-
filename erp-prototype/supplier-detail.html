@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-供应商详情</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">供应商管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html" class="active">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+        <a href="sitemap.html">总导航页</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>供应商管理</span><span>/</span><span>供应商详情</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">供应商详情</div>
+          <div class="muted">查看供应商档案、供货能力、结算条款、到货表现和异常记录。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="supplier-master.html">返回供应商列表</a>
+          <a class="btn primary" href="supplier-edit.html">编辑供应商</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="detail-header">
+          <div class="detail-title">
+            <div class="section-title">杭州恒远纸品有限公司</div>
+            <div class="detail-tags">
+              <span class="tag">核心供应商</span>
+              <span class="tag">华东地区</span>
+              <span class="status s-done">正常供货</span>
+            </div>
+          </div>
+        </div>
+        <div class="detail-meta-grid" style="margin-top:16px">
+          <div class="detail-meta-item"><div class="muted">本月采购额</div><div class="metric">¥124万</div></div>
+          <div class="detail-meta-item"><div class="muted">平均交期</div><div class="metric">4.2天</div></div>
+          <div class="detail-meta-item"><div class="muted">准时到货率</div><div class="metric">96%</div></div>
+          <div class="detail-meta-item"><div class="muted">结算账期</div><div class="metric">45天</div></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="detail-split">
+          <div class="content-stack">
+            <div class="data-points">
+              <div class="data-point"><div><div class="name">供应商编码</div><div class="desc">主数据唯一标识</div></div><div class="value">S00009</div></div>
+              <div class="data-point"><div><div class="name">联系人 / 电话</div><div class="desc">采购、收货异常统一联系窗口</div></div><div class="value">李经理 / 13900004567</div></div>
+              <div class="data-point"><div><div class="name">主营品类</div><div class="desc">用于采购推荐与供应商比价</div></div><div class="value">纸品 / 包装辅料</div></div>
+              <div class="data-point"><div><div class="name">默认结算方式</div><div class="desc">采购订单与应付结算带入</div></div><div class="value">月结45天</div></div>
+              <div class="data-point"><div><div class="name">地址</div><div class="desc">合同与物流基础信息</div></div><div class="value">杭州市余杭区仓前街道文一西路 1688 号</div></div>
+            </div>
+          </div>
+          <div class="detail-side">
+            <div class="card">
+              <strong>最近业务</strong>
+              <div class="timeline">
+                <div class="item"><div class="record-item-title">采购订单 PO250056</div><div class="record-item-meta">昨天 09:30 · 金额 ¥215,000</div></div>
+                <div class="item"><div class="record-item-title">到货签收 GR250087</div><div class="record-item-meta">05-08 16:40 · 60 箱</div></div>
+                <div class="item"><div class="record-item-title">收货异常关闭</div><div class="record-item-meta">05-06 18:12 · 包装破损已处理</div></div>
+              </div>
+            </div>
+            <div class="card">
+              <strong>合作提示</strong>
+              <div class="note info" style="margin-top:10px">该供应商近 30 天供货稳定，可作为商品 P10031 默认供应商。</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

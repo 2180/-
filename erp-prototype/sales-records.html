@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-历史订单</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">销售管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <div class="nav-group">
+          <div class="nav-parent active">销售管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="sales.html">销售总览</a>
+            <a href="sales-orders-list.html">销售订单列表</a>
+            <a href="sales-outbound-list.html">出库任务</a>
+            <a href="sales-shortage-list.html">缺货订单</a>
+            <a href="sales-records.html" class="active">历史订单</a>
+          </div>
+        </div>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>销售管理</span><span>/</span><span>历史订单</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">历史订单</div>
+          <div class="muted">查看已完成、已关闭的销售订单历史记录，支持按客户和时间检索。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+      <section class="panel">
+        <table>
+          <thead>
+            <tr>
+              <th>订单编号</th>
+              <th>客户名称</th>
+              <th>完成日期</th>
+              <th>订单金额</th>
+              <th>订单状态</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>SO249921</td>
+              <td>华东商贸</td>
+              <td>2026-04-28</td>
+              <td>¥32,000</td>
+              <td><span class="status s-done">已完成</span></td>
+              <td><a class="link" href="sales-detail.html">查看详情</a></td>
+            </tr>
+            <tr>
+              <td>SO249870</td>
+              <td>北方零售</td>
+              <td>2026-04-25</td>
+              <td>¥16,500</td>
+              <td><span class="status s-pass">已关闭</span></td>
+              <td><a class="link" href="sales-detail.html">查看详情</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

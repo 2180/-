@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-客户管理</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">客户管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html" class="active">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>首页</span><span>/</span><span>客户管理</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">客户管理</div>
+          <div class="muted">维护客户基础档案、授信额度、联系人、收货地址和价格策略。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">功能入口</div><div class="muted">客户主数据相关操作</div></div>
+        <div class="module-switcher">
+          <a class="switch-chip" href="sales-create.html"><span>新建销售单</span><span class="meta">从客户档案直接发起销售业务。</span></a>
+          <a class="switch-chip" href="reports.html"><span>客户分析</span><span class="meta">查看客户销售贡献、复购表现和结构分布。</span></a>
+          <a class="switch-chip" href="approval.html"><span>授信审批</span><span class="meta">处理授信变更、额度超限等风险控制审批。</span></a>
+          <a class="switch-chip" href="customer-detail.html"><span>客户详情</span><span class="meta">查看联系人、授信额度、结算方式和相关订单。</span></a>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">客户档案列表</div><div class="muted">共 136 家客户</div></div>
+        <div class="filters">
+          <div class="field"><label>客户名称/编码</label><input class="input" value="CUS0008 / 华东商贸" /></div>
+          <div class="field"><label>客户等级</label><input class="input" value="A类客户" /></div>
+          <div class="field"><label>销售负责人</label><input class="input" value="李敏" /></div>
+          <div class="field"><label>授信状态</label><input class="input" value="正常" /></div>
+          <div class="field"><label>结算方式</label><input class="input" value="月结30天" /></div>
+        </div>
+        <div class="actions"><a class="btn secondary" href="generic-edit.html">批量导入</a><a class="btn ghost" href="reports.html">客户分析</a><a class="btn primary" href="customer-edit.html">新增客户</a></div>
+        <table>
+          <thead><tr><th>客户编码</th><th>客户名称</th><th>客户等级</th><th>销售负责人</th><th>授信额度</th><th>结算方式</th><th>近30天销售额</th><th>状态</th><th>操作</th></tr></thead>
+          <tbody>
+            <tr><td>CUS0008</td><td>华东商贸</td><td>A类</td><td>李敏</td><td>¥500,000</td><td>月结30天</td><td>¥128,000</td><td><span class="status s-done">正常</span></td><td><a class="link" href="customer-detail.html">详情</a> / <a class="link" href="customer-edit.html">编辑</a> / <a class="link" href="sales.html">相关订单</a></td></tr>
+            <tr><td>CUS0012</td><td>北方零售</td><td>B类</td><td>周凯</td><td>¥200,000</td><td>现款现结</td><td>¥46,000</td><td><span class="status s-pending">待复核</span></td><td><a class="link" href="customer-detail.html">详情</a> / <a class="link" href="customer-edit.html">编辑</a> / <a class="link" href="sales-create.html">新建销售单</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

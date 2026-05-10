@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-登录</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app" style="grid-template-columns: 1fr; max-width: 1120px; margin: 0 auto;">
+    <main class="main">
+      <section class="panel" style="padding: 0; overflow: hidden;">
+        <div class="detail-split" style="min-height: 680px; gap: 0;">
+          <div style="padding: 40px; background: linear-gradient(135deg,#1d4ed8 0%,#2563eb 45%,#60a5fa 100%); color: #fff; display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div style="font-size: 14px; opacity: .9; letter-spacing: .08em;">ERP PROTOTYPE</div>
+              <div style="font-size: 40px; font-weight: 800; margin-top: 14px; line-height: 1.2;">统一销售、采购、库存与审批流程</div>
+              <div style="margin-top: 16px; font-size: 14px; line-height: 1.8; opacity: .92; max-width: 480px;">面向业务演示的 ERP 原型系统，支持订单流转、缺货补货、库存调拨、商品主数据和审批链路联动。</div>
+            </div>
+            <div class="grid grid-3" style="color:#e0ecff;">
+              <div class="card" style="background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.18);"><strong style="color:#fff">销售协同</strong><div class="helper" style="color:#e0ecff">客户、订单、出库、回款一体化</div></div>
+              <div class="card" style="background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.18);"><strong style="color:#fff">采购联动</strong><div class="helper" style="color:#e0ecff">缺货自动触发采购建议</div></div>
+              <div class="card" style="background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.18);"><strong style="color:#fff">库存可视</strong><div class="helper" style="color:#e0ecff">在途、冻结、预警状态集中展示</div></div>
+            </div>
+          </div>
+          <div style="padding: 40px; display: flex; flex-direction: column; justify-content: center;">
+            <div class="section-title" style="font-size: 28px;">欢迎登录</div>
+            <div class="muted" style="margin-top: 10px;">请输入账号信息，进入 ERP 原型站点。</div>
+            <div class="content-stack" style="margin-top: 24px;">
+              <div class="field"><label>账号</label><input class="input" value="zhangsan" /></div>
+              <div class="field"><label>密码</label><input class="input" value="123456" /></div>
+              <div class="field"><label>登录组织</label><input class="input" value="华东事业部" /></div>
+              <div class="note info">演示账号已预填，可直接进入工作台继续浏览业务链路。</div>
+              <div class="actions">
+                <a class="btn secondary" href="demo-flow.html">查看 Demo 链路</a>
+                <a class="btn primary" href="index.html">登录系统</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

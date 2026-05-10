@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-库存管理</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">库存管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <div class="nav-group">
+          <div class="nav-parent active">库存管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="inventory.html" class="active">库存总览</a>
+            <a href="inventory-by-warehouse.html">仓库汇总</a>
+            <a href="inventory-warning.html">库存预警</a>
+            <a href="inventory-flow-detail.html">库存流水</a>
+            <a href="inventory-freeze-records.html">冻结记录</a>
+            <a href="inventory-transfer-list.html">调拨任务</a>
+            <a href="inventory-adjust-list.html">调整任务</a>
+            <a href="inventory-count-list.html">盘点任务</a>
+          </div>
+        </div>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>首页</span><span>/</span><span>库存管理</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">库存管理</div>
+          <div class="muted">统一查看库存余额、预警、冻结、在途和仓间协同状态。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">库存运营概览</div><div class="muted">更新时间：2026-05-08 19:40</div></div>
+        <div class="kpi-strip">
+          <div class="card stat-card"><div class="muted">低库存商品</div><div class="metric">24</div><div class="helper">高风险 8 / 可转采购 12</div></div>
+          <div class="card stat-card"><div class="muted">冻结库存</div><div class="metric">6</div><div class="helper">待审批 3 / 待解冻 2</div></div>
+          <div class="card stat-card"><div class="muted">在途库存</div><div class="metric">20</div><div class="helper">采购在途 14 / 调拨在途 6</div></div>
+          <div class="card stat-card"><div class="muted">今日库存作业</div><div class="metric">19</div><div class="helper">调整 5 / 调拨 7 / 盘点 7</div></div>
+        </div>
+      </section>
+
+      <div class="grid dashboard-grid two-col">
+        <section class="panel list-section">
+          <div class="list-head">
+            <div>
+              <div class="section-title">库存总览列表</div>
+              <div class="muted">聚焦库存问题总览和处理入口，明细分析通过左侧二级导航继续下钻。</div>
+            </div>
+            <div class="list-meta"><span class="tag">预警商品 36</span><span class="tag">待处理异常 8</span></div>
+          </div>
+          <div class="filters">
+            <div class="field"><label>商品编码/名称</label><input class="input" value="P10002 / B商品" /></div>
+            <div class="field"><label>仓库</label><input class="input" value="上海仓" /></div>
+            <div class="field"><label>库存状态</label><input class="input" value="低库存" /></div>
+            <div class="field"><label>业务影响</label><input class="input" value="影响销售" /></div>
+            <div class="field"><label>统计日期</label><div class="date-control"><div class="date-range"><div><div class="value">2026-05-01 ~ 2026-05-08</div></div><div class="icon">📅</div></div></div></div>
+          </div>
+          <div class="actions" style="margin-top:14px"><a class="btn primary" href="inventory-adjust.html">新建库存调整</a><a class="btn secondary" href="inventory-transfer-create.html">发起调拨</a><a class="btn ghost" href="inventory-count-list.html">查看盘点任务</a></div>
+          <table style="margin-top:14px">
+            <thead><tr><th>商品</th><th>仓库</th><th>现有库存</th><th>可用库存</th><th>在途/冻结</th><th>库存状态</th><th>业务影响</th><th>操作</th></tr></thead>
+            <tbody>
+              <tr><td>P10002 / B商品</td><td>上海仓</td><td>32</td><td>12</td><td>在途 20 / 冻结 10</td><td><span class="status s-pending">低库存</span></td><td><span class="status s-reject">影响销售</span></td><td><a class="link" href="inventory-detail.html">详情</a> / <a class="link" href="inventory-warning-convert.html">转采购</a> / <a class="link" href="inventory-transfer-create.html">发起调拨</a></td></tr>
+              <tr><td>P10008 / H商品</td><td>华东仓</td><td>180</td><td>100</td><td>在途 0 / 冻结 80</td><td><span class="status s-part">冻结中</span></td><td><span class="status s-pending">影响可售</span></td><td><a class="link" href="inventory-detail.html">详情</a> / <a class="link" href="inventory-freeze-records.html">冻结记录</a> / <a class="link" href="inventory-unfreeze-apply.html">申请解冻</a></td></tr>
+              <tr><td>P10015 / K商品</td><td>华南仓</td><td>260</td><td>220</td><td>在途 0 / 冻结 0</td><td><span class="status s-done">正常</span></td><td><span class="status s-pass">可支持调拨</span></td><td><a class="link" href="inventory-detail.html">详情</a> / <a class="link" href="inventory-transfer-create.html">发起调拨</a> / <a class="link" href="inventory-flow-detail.html">库存流水</a></td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="content-stack side-section">
+          <section class="panel"><div class="panel-head"><div><div class="section-title">库存风险提醒</div><div class="muted">优先处理会影响履约和账实准确性的库存问题。</div></div></div><div class="risk-list"><div class="risk-item"><div><strong>B商品低库存并影响销售出库</strong><div class="helper">上海仓可用库存仅 12 件，当前已有 2 张订单待履约。</div></div><a class="btn ghost" href="inventory-warning.html">查看预警</a></div><div class="risk-item"><div><strong>H商品冻结库存较高</strong><div class="helper">冻结 80 件，占现存库存 44%，建议尽快完成复检和解冻判断。</div></div><a class="btn ghost" href="inventory-freeze-records.html">查看记录</a></div><div class="risk-item"><div><strong>3 条库存调整待审批</strong><div class="helper">涉及盘点差异和损耗修正，未处理会影响库存准确性。</div></div><a class="btn ghost" href="approval.html">去审批</a></div></div></section>
+          <section class="panel"><div class="panel-head"><div><div class="section-title">协同入口</div><div class="muted">库存是销采协同的中枢，入口按问题类型组织。</div></div></div><div class="quick-grid"><a class="quick-entry" href="inventory-warning.html"><strong>库存预警</strong><span>集中处理缺货、补货和业务影响商品。</span></a><a class="quick-entry" href="inventory-transfer-list.html"><strong>调拨任务</strong><span>查看调拨执行进度和跨仓补货情况。</span></a><a class="quick-entry" href="inventory-adjust-list.html"><strong>调整任务</strong><span>处理账实差异、盘盈盘亏和审批结果。</span></a><a class="quick-entry" href="inventory-count-list.html"><strong>盘点任务</strong><span>追踪盘点执行状态和差异处理结果。</span></a><a class="quick-entry" href="inventory-source-purchase.html"><strong>采购来源</strong><span>查看在途和入库来源，判断补货进度。</span></a><a class="quick-entry" href="inventory-source-sales.html"><strong>销售占用</strong><span>查看订单预占和出库占用明细。</span></a></div></section>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

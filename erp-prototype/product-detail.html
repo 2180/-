@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-商品详情</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">商品管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html" class="active">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+        <a href="sitemap.html">总导航页</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>商品管理</span><span>/</span><span>商品详情</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">商品详情</div>
+          <div class="muted">查看商品基础属性、库存表现、价格策略和上下游业务关联。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="product-master.html">返回商品列表</a>
+          <a class="btn primary" href="product-edit.html">编辑商品</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="detail-header">
+          <div class="detail-title">
+            <div class="section-title">P10001 / A商品</div>
+            <div class="detail-tags">
+              <span class="tag">成品</span>
+              <span class="tag">自有品牌</span>
+              <span class="status s-done">启用</span>
+              <span class="status s-pass">在售</span>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="btn secondary" href="product-price-strategy.html">价格策略</a>
+            <a class="btn secondary" href="product-inventory-link.html">库存关联</a>
+            <a class="btn ghost" href="import-products.html">批量导入</a>
+          </div>
+        </div>
+        <div class="detail-meta-grid" style="margin-top:16px">
+          <div class="detail-meta-item"><div class="muted">规格</div><div class="metric">12件装</div></div>
+          <div class="detail-meta-item"><div class="muted">标准销售价</div><div class="metric">¥120</div></div>
+          <div class="detail-meta-item"><div class="muted">采购参考价</div><div class="metric">¥85</div></div>
+          <div class="detail-meta-item"><div class="muted">安全库存</div><div class="metric">30</div></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="tabs">
+          <span class="tab active">基础信息</span>
+          <span class="tab">库存视图</span>
+          <span class="tab">价格策略</span>
+          <span class="tab">业务记录</span>
+        </div>
+        <div class="detail-split">
+          <div class="content-stack">
+            <div class="data-points">
+              <div class="data-point"><div><div class="name">商品名称</div><div class="desc">用于销售、采购、库存与报表统一展示</div></div><div class="value">A商品</div></div>
+              <div class="data-point"><div><div class="name">分类 / 品牌</div><div class="desc">支持多维统计与筛选</div></div><div class="value">成品 / 自有品牌</div></div>
+              <div class="data-point"><div><div class="name">默认仓库</div><div class="desc">新业务单据默认带出库存所在仓</div></div><div class="value">华东成品仓</div></div>
+              <div class="data-point"><div><div class="name">默认供应商</div><div class="desc">采购建议与补货申请可自动引用</div></div><div class="value">上海联采供应链</div></div>
+              <div class="data-point"><div><div class="name">库存预警</div><div class="desc">低于安全库存时自动进入预警池</div></div><div class="value">已启用</div></div>
+            </div>
+          </div>
+          <div class="detail-side">
+            <div class="card">
+              <strong>库存摘要</strong>
+              <div class="data-points">
+                <div class="data-point"><div class="name">现存量</div><div class="value">186</div></div>
+                <div class="data-point"><div class="name">可用量</div><div class="value">148</div></div>
+                <div class="data-point"><div class="name">在途量</div><div class="value">40</div></div>
+                <div class="data-point"><div class="name">锁定量</div><div class="value">38</div></div>
+              </div>
+            </div>
+            <div class="card">
+              <strong>近7日动态</strong>
+              <div class="timeline">
+                <div class="item"><div class="record-item-title">销售出库 24 箱</div><div class="record-item-meta">昨天 15:22 · SO250118</div></div>
+                <div class="item"><div class="record-item-title">采购到货 60 箱</div><div class="record-item-meta">05-08 10:10 · PO250056</div></div>
+                <div class="item"><div class="record-item-title">价格策略调整</div><div class="record-item-meta">05-07 18:32 · 销售部</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

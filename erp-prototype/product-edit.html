@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-编辑商品</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">商品管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html" class="active">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+        <a href="sitemap.html">总导航页</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>商品管理</span><span>/</span><span>编辑商品</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">编辑商品</div>
+          <div class="muted">支持修改价格、库存策略、供应关系与销售属性，保留原始商品编码。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="product-detail.html">取消编辑</a>
+          <a class="btn primary" href="product-detail.html">保存变更</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">基础信息</div><div class="muted">可编辑字段</div></div>
+        <div class="grid grid-4">
+          <div class="field"><label>商品编码</label><input class="input" value="P10001" /></div>
+          <div class="field"><label>商品名称</label><input class="input" value="A商品" /></div>
+          <div class="field"><label>商品分类</label><input class="input" value="成品" /></div>
+          <div class="field"><label>规格</label><input class="input" value="标准款 / 12件装" /></div>
+          <div class="field"><label>品牌</label><input class="input" value="自有品牌" /></div>
+          <div class="field"><label>单位</label><input class="input" value="箱" /></div>
+          <div class="field"><label>条码</label><input class="input" value="6901000000001" /></div>
+          <div class="field"><label>状态</label><input class="input" value="启用" /></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">经营属性</div><div class="muted">价格与库存</div></div>
+        <div class="grid grid-4">
+          <div class="field"><label>标准销售价</label><input class="input" value="120" /></div>
+          <div class="field"><label>采购参考价</label><input class="input" value="85" /></div>
+          <div class="field"><label>安全库存</label><input class="input" value="30" /></div>
+          <div class="field"><label>预警阈值</label><input class="input" value="25" /></div>
+          <div class="field"><label>默认仓库</label><input class="input" value="华东成品仓" /></div>
+          <div class="field"><label>默认供应商</label><input class="input" value="上海联采供应链" /></div>
+          <div class="field"><label>保质期</label><input class="input" value="365天" /></div>
+          <div class="field"><label>销售状态</label><input class="input" value="在售" /></div>
+        </div>
+        <div class="note success" style="margin-top:14px">本次修改将同步影响新建销售单、采购建议、库存预警和报表展示。</div>
+        <div class="actions" style="margin-top:14px">
+          <a class="btn secondary" href="product-master.html">返回列表</a>
+          <a class="btn ghost" href="product-price-strategy.html">查看价格策略</a>
+          <a class="btn primary" href="product-detail.html">保存并返回详情</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

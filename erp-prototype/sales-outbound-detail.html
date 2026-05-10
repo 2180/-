@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-销售出库详情</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">销售管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <div class="nav-group">
+          <div class="nav-parent active">销售管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="sales.html">销售总览</a>
+            <a href="sales-orders-list.html">销售订单列表</a>
+            <a href="sales-outbound-list.html" class="active">出库任务</a>
+            <a href="sales-shortage-list.html">缺货订单</a>
+            <a href="sales-records.html">历史订单</a>
+          </div>
+        </div>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main"><div class="breadcrumb"><span>销售管理</span><span>/</span><span>销售出库详情</span></div><div class="topbar"><div><div class="title">销售出库详情</div><div class="muted">统一查看拣货、复核、实出结果、缺口处理和库存联动信息。</div></div><div class="toolbar"><a class="btn ghost" href="profile.html">张三 / 销售主管</a><a class="btn ghost" href="login.html">退出登录</a></div></div><section class="panel"><div class="detail-header"><div class="detail-title"><div><strong style="font-size:20px">CK250001</strong><span class="muted"> / 销售出库单</span></div><div class="detail-tags"><span class="status s-part">部分出库</span><span class="status s-pass">已复核</span><span class="status s-reject">剩余待补货</span></div></div><div class="actions"><a class="btn secondary" href="sales-detail.html">查看来源订单</a><a class="btn secondary" href="inventory.html">查看库存影响</a><a class="btn primary" href="demo-flow.html">查看链路</a></div></div></section><section class="panel"><div class="panel-head"><div class="section-title">出库处理流程</div><div class="muted">订单拣货、复核、出库和异常处理过程。</div></div><div class="flow-steps"><div class="flow-step done"><span class="flow-dot"></span>生成出库单</div><div class="flow-step done"><span class="flow-dot"></span>完成拣货</div><div class="flow-step done"><span class="flow-dot"></span>完成复核</div><div class="flow-step active"><span class="flow-dot"></span>部分出库</div><div class="flow-step"><span class="flow-dot"></span>待补货续出</div></div></section><section class="panel"><div class="panel-head"><div class="section-title">出库概览</div></div><div class="process-summary"><div class="process-card"><div class="muted">应出数量</div><div class="metric">40</div><div class="helper">2 个商品行</div></div><div class="process-card"><div class="muted">实出数量</div><div class="metric">22</div><div class="helper">已完成 55%</div></div><div class="process-card"><div class="muted">待补缺口</div><div class="metric">18</div><div class="helper">B 商品缺货</div></div></div></section><div class="detail-split"><section class="panel"><div class="panel-head"><div class="section-title">出库明细</div></div><table><thead><tr><th>商品编码</th><th>商品名称</th><th>应出数量</th><th>实出数量</th><th>库位</th><th>拣货人</th><th>复核人</th><th>状态</th></tr></thead><tbody><tr><td>P10001</td><td>A商品</td><td>10</td><td>10</td><td>A-01</td><td>李四</td><td>王五</td><td><span class="status s-done">已完成</span></td></tr><tr><td>P10002</td><td>B商品</td><td>30</td><td>12</td><td>A-03</td><td>李四</td><td>王五</td><td><span class="status s-part">部分出库</span></td></tr></tbody></table><div class="note info" style="margin-top:14px">商品 B 因库存不足仅完成部分出库，剩余数量待补货后继续履约。</div></section><section class="detail-side"><section class="panel"><div class="panel-head"><div class="section-title">操作日志</div></div><div class="record-list"><div class="record-item"><div class="record-item-head"><div class="record-item-title">完成拣货</div><div class="record-item-meta">2026-05-06 18:55 / 李四</div></div><div class="record-item-desc">按库位完成拣货，B 商品实拣数量不足，已标记库存缺口。</div></div><div class="record-item"><div class="record-item-head"><div class="record-item-title">完成复核</div><div class="record-item-meta">2026-05-06 19:05 / 王五</div></div><div class="record-item-desc">确认 A 商品全部出库，B 商品仅完成 12 件实出。</div></div></div></section><section class="panel"><div class="panel-head"><div class="section-title">关联单据</div></div><div class="linked-list"><div class="linked-card"><strong>来源销售单</strong><div class="helper">SO250001 / 华东商贸</div><a class="link" href="sales-detail.html">查看详情</a></div><div class="linked-card"><strong>补货采购申请</strong><div class="helper">CGSQ250001 / 缺货补货</div><a class="link" href="purchase-request-create.html">查看采购</a></div></div><div class="actions" style="margin-top:14px"><a class="btn secondary" href="sales-outbound-list.html">返回出库任务</a><a class="btn primary" href="sales-detail.html">查看销售订单</a><a class="btn primary" href="purchase-request-create.html">发起补货</a></div></section></section></div></main>
+  </div>
+</body>
+</html>

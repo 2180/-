@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-采购管理</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">采购管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <div class="nav-group">
+          <div class="nav-parent active">采购管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="purchase.html" class="active">采购总览</a>
+            <a href="purchase-requests-list.html">采购申请列表</a>
+            <a href="purchase-orders-list.html">采购订单列表</a>
+            <a href="purchase-records.html">收货任务</a>
+            <a href="purchase-exception-list.html">收货异常</a>
+          </div>
+        </div>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>首页</span><span>/</span><span>采购管理</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">采购管理</div>
+          <div class="muted">统一查看采购申请、执行进度、到货异常和补货协同状态。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+
+      <section class="panel overview-section">
+        <div class="panel-head"><div class="section-title">采购执行概览</div><div class="muted">更新时间：2026-05-08 19:40</div></div>
+        <div class="kpi-strip">
+          <div class="card stat-card"><div class="muted">今日新增申请</div><div class="metric">16</div><div class="helper">缺货转单 9 / 主动备货 7</div></div>
+          <div class="card stat-card"><div class="muted">待审批申请</div><div class="metric">6</div><div class="helper">高优先级 3 / 超时 1</div></div>
+          <div class="card stat-card"><div class="muted">待到货采购</div><div class="metric">11</div><div class="helper">今日应到货 4 / 延期 2</div></div>
+          <div class="card stat-card"><div class="muted">收货异常</div><div class="metric">2</div><div class="helper">数量差异 1 / 质量异常 1</div></div>
+        </div>
+      </section>
+
+      <div class="grid dashboard-grid two-col">
+        <section class="panel list-section">
+          <div class="list-head">
+            <div><div class="section-title">采购总览</div><div class="muted">兼顾采购申请、审批、下单、到货等关键状态，符合真实采购执行过程的追踪方式。</div></div>
+            <div class="list-meta"><span class="tag">执行中采购 64</span><span class="tag">待跟进到货 11</span></div>
+          </div>
+          <div class="filter-panel">
+            <div class="filter-grid">
+              <div class="field"><label>申请单号</label><input class="input" value="CGSQ250001" /></div>
+              <div class="field"><label>关联销售单</label><input class="input" value="SO250001" /></div>
+              <div class="field"><label>申请状态</label><input class="input" value="待审批" /></div>
+              <div class="field"><label>审批状态</label><input class="input" value="待审批" /></div>
+              <div class="field"><label>申请日期</label><div class="date-control"><div class="date-range"><div><div class="value">2026-05-01 ~ 2026-05-08</div></div><div class="icon">📅</div></div></div></div>
+            </div>
+            <div class="filter-actions">
+              <div class="left">
+                <a class="btn secondary" href="purchase.html">重置筛选</a>
+                <a class="btn ghost" href="supplier-master.html">查看供应商</a>
+                <a class="btn ghost" href="purchase-records.html">收货任务</a>
+              </div>
+              <div class="right">
+                <a class="btn secondary" href="purchase-orders-list.html">查看采购订单</a>
+                <a class="btn ghost" href="purchase-request-create.html">从缺货建议导入</a>
+                <a class="btn primary" href="purchase-request-create.html">新建采购申请</a>
+              </div>
+            </div>
+          </div>
+          <table style="margin-top:14px">
+            <thead><tr><th>申请/采购单号</th><th>关联销售单</th><th>供应商</th><th>申请/执行状态</th><th>审批状态</th><th>到货状态</th><th>异常状态</th><th>操作</th></tr></thead>
+            <tbody>
+              <tr><td>CGSQ250001 / CG250001</td><td>SO250001</td><td>XX供应商</td><td><span class="status s-part">执行中</span></td><td><span class="status s-pass">审批通过</span></td><td><span class="status s-pending">部分到货</span></td><td><span class="status s-done">正常</span></td><td><a class="link" href="purchase-detail.html">详情</a> / <a class="link" href="purchase-receipt-detail.html">收货</a> / <a class="link" href="inventory-source-purchase.html">入库联动</a></td></tr>
+              <tr><td>CGSQ250014</td><td>SO250026</td><td>待指定</td><td><span class="status s-pending">待审批</span></td><td><span class="status s-pending">待审批</span></td><td><span class="status s-draft">未下单</span></td><td><span class="status s-done">正常</span></td><td><a class="link" href="purchase-requests-list.html">申请列表</a> / <a class="link" href="approval.html">处理审批</a> / <a class="link" href="supplier-master.html">选供应商</a></td></tr>
+              <tr><td>CG250031</td><td>-</td><td>远新电子</td><td><span class="status s-pass">已下单</span></td><td><span class="status s-pass">审批通过</span></td><td><span class="status s-part">待收货</span></td><td><span class="status s-reject">异常待处理</span></td><td><a class="link" href="purchase-detail.html">详情</a> / <a class="link" href="receipt-exception.html">异常处理</a> / <a class="link" href="supplier-master.html">供应商档案</a></td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="content-stack side-section">
+          <section class="panel"><div class="panel-head"><div><div class="section-title">采购风险提醒</div><div class="muted">优先展示影响补货、到货和供应稳定性的风险。</div></div></div><div class="risk-list"><div class="risk-item"><div><strong>PO250031 到货数量异常</strong><div class="helper">实收少 12 件，当前无法完整入库，已影响销售缺货订单补齐。</div></div><a class="btn ghost" href="receipt-exception.html">处理异常</a></div><div class="risk-item"><div><strong>3 条补货申请待审批</strong><div class="helper">均来自低库存商品，若审批延后，可能影响后续销售履约。</div></div><a class="btn ghost" href="approval.html">去审批</a></div><div class="risk-item"><div><strong>供应商远新电子准交率下降</strong><div class="helper">近30天准时交付率降至 88%，建议复核后续采购占比。</div></div><a class="btn ghost" href="supplier-master.html">查看供应商</a></div></div></section>
+          <section class="panel"><div class="panel-head"><div><div class="section-title">协同入口</div><div class="muted">采购要与销售需求、库存状态、供应商能力同步联动。</div></div></div><div class="quick-grid"><a class="quick-entry" href="purchase-requests-list.html"><strong>采购申请列表</strong><span>查看待审批、待下单和来源需求。</span></a><a class="quick-entry" href="purchase-orders-list.html"><strong>采购订单列表</strong><span>跟踪已下单、到货中、已完成订单。</span></a><a class="quick-entry" href="purchase-records.html"><strong>收货任务</strong><span>查看到货登记、入库结果和关联库存。</span></a><a class="quick-entry" href="purchase-exception-list.html"><strong>收货异常</strong><span>集中跟踪质检异常、少收、拒收处理。</span></a></div></section>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

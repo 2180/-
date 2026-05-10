@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-审批中心</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">审批中心</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html" class="active">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>首页</span><span>/</span><span>审批中心</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">审批中心</div>
+          <div class="muted">统一查看销售、采购、库存相关待办审批，突出优先级、超时风险和审批效率。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">审批工作概览</div><div class="muted">更新时间：2026-05-08 19:58</div></div>
+        <div class="kpi-strip">
+          <div class="card stat-card"><div class="muted">待我审批</div><div class="metric">14</div><div class="helper">超时 3 / 高优先级 5</div></div>
+          <div class="card stat-card"><div class="muted">今日已审批</div><div class="metric">18</div><div class="helper">通过 15 / 驳回 3</div></div>
+          <div class="card stat-card"><div class="muted">销售相关审批</div><div class="metric">5</div><div class="helper">金额超限 1 / 超时 2</div></div>
+          <div class="card stat-card"><div class="muted">库存相关审批</div><div class="metric">3</div><div class="helper">冻结 2 / 调整 1</div></div>
+        </div>
+      </section>
+
+      <div class="grid dashboard-grid two-col">
+        <section class="panel">
+          <div class="list-head"><div><div class="section-title">待我审批</div><div class="muted">按业务类型、发起人、节点和超时风险组织审批列表，贴近真实审批工作台逻辑。</div></div><div class="list-meta"><span class="tag">超时审批 3</span><span class="tag">高优先级 5</span></div></div>
+          <div class="tabs"><span class="tab active">待我审批</span><span class="tab">我已审批</span><span class="tab">我发起的</span></div>
+          <div class="filters"><div class="field"><label>单据类型</label><input class="input" value="销售订单" /></div><div class="field"><label>单据编号</label><input class="input" value="SO250018" /></div><div class="field"><label>发起人</label><input class="input" value="张三" /></div><div class="field"><label>审批节点</label><input class="input" value="销售主管审批" /></div><div class="field"><label>发起日期</label><div class="date-control"><div class="date-range"><div><div class="value">2026-05-01 ~ 2026-05-08</div></div><div class="icon">📅</div></div></div></div></div>
+          <table style="margin-top:14px"><thead><tr><th>单据类型</th><th>单据编号</th><th>发起人</th><th>发起时间</th><th>当前节点</th><th>状态</th><th>操作</th></tr></thead><tbody><tr><td>销售订单</td><td>SO250018</td><td>张三</td><td>2026-05-07 18:20</td><td><div class="approval-stage"><span class="approval-chip active">销售主管审批</span><span class="approval-chip overdue">超时 1.5h</span></div></td><td><span class="status s-pending">待审批</span></td><td><a class="link" href="approval-pass.html">通过</a> / <a class="link" href="approval-reject.html">驳回</a> / <a class="link" href="sales-detail.html">查看单据</a></td></tr><tr><td>采购申请</td><td>CGSQ250014</td><td>周凯</td><td>2026-05-08 10:15</td><td><div class="approval-stage"><span class="approval-chip active">采购经理审批</span></div></td><td><span class="status s-pending">待审批</span></td><td><a class="link" href="approval-pass.html">通过</a> / <a class="link" href="approval-reject.html">驳回</a> / <a class="link" href="purchase-detail.html">查看单据</a></td></tr><tr><td>库存冻结</td><td>DJ250007</td><td>赵峰</td><td>2026-05-08 15:42</td><td><div class="approval-stage"><span class="approval-chip active">仓储经理审批</span></div></td><td><span class="status s-pending">待审批</span></td><td><a class="link" href="approval-pass.html">通过</a> / <a class="link" href="approval-reject.html">驳回</a> / <a class="link" href="inventory-detail.html">查看单据</a></td></tr></tbody></table>
+        </section>
+        <section class="content-stack"><section class="panel"><div class="panel-head"><div class="section-title">审批风险提醒</div></div><div class="risk-list"><div class="risk-item"><div><strong>销售订单 SO250018 审批超时</strong><div class="helper">已等待 1.5 小时，若继续延后将影响出库排程和客户交付。</div></div><a class="btn ghost" href="sales-detail.html">查看单据</a></div><div class="risk-item"><div><strong>3 条缺货补货申请待审批</strong><div class="helper">均关联低库存商品，审批延后将继续放大履约风险。</div></div><a class="btn ghost" href="purchase.html">查看采购</a></div><div class="risk-item"><div><strong>冻结审批影响可售库存</strong><div class="helper">华东仓 H 商品冻结申请未处理，已影响可用库存判断。</div></div><a class="btn ghost" href="inventory-detail.html">查看库存</a></div></div></section></section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

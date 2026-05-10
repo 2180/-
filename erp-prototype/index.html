@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-首页</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">业务工作台</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html" class="active">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="breadcrumb"><span>首页</span><span>/</span><span>工作台</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">业务工作台</div>
+          <div class="muted">围绕待办处理、异常预警、订单推进和库存协同组织首页，贴近真实 ERP 生产系统的日常使用方式。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+
+      <section class="panel workbench-summary">
+        <div class="summary-bar">
+          <div>
+            <div class="section-title" style="margin-bottom:6px">今日工作重点</div>
+            <div class="muted">当前有 14 项关键任务待处理，建议优先完成审批、缺货补货和异常收货处理。</div>
+          </div>
+          <div class="summary-tags">
+            <span class="tag">销售待出库 28</span>
+            <span class="tag">采购待到货 11</span>
+            <span class="tag">库存预警 36</span>
+            <span class="tag">待办审批 14</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div class="section-title">核心业务概览</div>
+          <div class="muted">更新时间：2026-05-08 19:30</div>
+        </div>
+        <div class="kpi-strip">
+          <div class="card stat-card">
+            <div class="muted">今日销售订单</div>
+            <div class="metric">128</div>
+            <div class="helper">待审批 5 / 待出库 28 / 缺货 9</div>
+          </div>
+          <div class="card stat-card">
+            <div class="muted">采购执行中</div>
+            <div class="metric">64</div>
+            <div class="helper">待审批 6 / 待到货 11 / 异常 2</div>
+          </div>
+          <div class="card stat-card">
+            <div class="muted">库存预警</div>
+            <div class="metric">36</div>
+            <div class="helper">低库存 24 / 冻结 6 / 呆滞 12</div>
+          </div>
+          <div class="card stat-card">
+            <div class="muted">今日已处理任务</div>
+            <div class="metric">42</div>
+            <div class="helper">审批 18 / 出入库 15 / 调整盘点 9</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="grid dashboard-grid two-col">
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="section-title">我的待办</div>
+              <div class="muted">生产系统首页优先展示需要马上处理的事项。</div>
+            </div>
+            <a class="link" href="approval.html">查看全部</a>
+          </div>
+          <div class="todo-list">
+            <div class="todo-item">
+              <div>
+                <strong>销售订单审批</strong>
+                <div class="helper">SO250018 / 华东商贸 / 金额 ¥86,400 / 已超 1.5 小时未处理</div>
+              </div>
+              <div class="actions">
+                <span class="status s-pending">待审批</span>
+                <a class="btn ghost" href="approval-pass.html">立即处理</a>
+              </div>
+            </div>
+            <div class="todo-item">
+              <div>
+                <strong>低库存补货建议待确认</strong>
+                <div class="helper">A商品、H商品等 8 个 SKU 低于安全库存，建议转采购申请。</div>
+              </div>
+              <div class="actions">
+                <span class="status s-reject">高优先级</span>
+                <a class="btn ghost" href="inventory-warning.html">查看预警</a>
+              </div>
+            </div>
+            <div class="todo-item">
+              <div>
+                <strong>采购收货异常待处理</strong>
+                <div class="helper">PO250031 到货数量差异 12 件，需确认是否部分入库或驳回。</div>
+              </div>
+              <div class="actions">
+                <span class="status s-pending">待处理</span>
+                <a class="btn ghost" href="receipt-exception.html">处理异常</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="section-title">快捷操作</div>
+              <div class="muted">按高频业务动作组织，不堆砌无关入口。</div>
+            </div>
+          </div>
+          <div class="quick-grid">
+            <a class="quick-entry" href="sales-create.html">
+              <strong>新建销售订单</strong>
+              <span>录入客户、商品、价格和交付要求。</span>
+            </a>
+            <a class="quick-entry" href="purchase-request-create.html">
+              <strong>发起采购申请</strong>
+              <span>基于缺货或业务需求生成采购申请。</span>
+            </a>
+            <a class="quick-entry" href="inventory-transfer-create.html">
+              <strong>发起仓间调拨</strong>
+              <span>跨仓补货，解决区域仓缺货问题。</span>
+            </a>
+            <a class="quick-entry" href="inventory-adjust.html">
+              <strong>库存调整</strong>
+              <span>处理盘盈盘亏、账实差异和纠偏。</span>
+            </a>
+            <a class="quick-entry" href="product-create.html">
+              <strong>新增商品</strong>
+              <span>维护商品编码、规格、单位和安全库存。</span>
+            </a>
+            <a class="quick-entry" href="profile.html">
+              <strong>个人中心</strong>
+              <span>查看账号信息、角色权限和通知设置。</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

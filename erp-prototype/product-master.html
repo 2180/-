@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-商品管理</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">商品管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html" class="active">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>首页</span><span>/</span><span>商品管理</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">商品管理</div>
+          <div class="muted">维护商品编码、分类、规格、单位、价格、安全库存和上下架状态。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">功能入口</div><div class="muted">商品主数据相关操作</div></div>
+        <div class="module-switcher">
+          <a class="switch-chip" href="product-import-records.html"><span>导入记录</span><span class="meta">查看批量导入历史与失败原因。</span></a>
+          <a class="switch-chip" href="product-price-strategy.html"><span>价格策略</span><span class="meta">维护标准销售价、采购参考价和客户价格政策。</span></a>
+          <a class="switch-chip" href="product-inventory-link.html"><span>库存关联</span><span class="meta">查看商品在各仓库存量、安全库存与预警状态。</span></a>
+          <a class="switch-chip" href="reports.html"><span>商品分析</span><span class="meta">从经营视角查看商品销售、采购和库存表现。</span></a>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">商品档案列表</div><div class="muted">共 268 条商品资料</div></div>
+        <div class="filters">
+          <div class="field"><label>商品编码/名称</label><input class="input" value="P10001 / A商品" /></div>
+          <div class="field"><label>商品分类</label><input class="input" value="成品" /></div>
+          <div class="field"><label>品牌</label><input class="input" value="自有品牌" /></div>
+          <div class="field"><label>状态</label><input class="input" value="启用" /></div>
+          <div class="field"><label>库存预警</label><input class="input" value="仅看低库存" /></div>
+        </div>
+        <div class="actions"><a class="btn secondary" href="import-products.html">批量导入</a><a class="btn ghost" href="product-import-records.html">导入记录</a><a class="btn ghost" href="product-price-strategy.html">价格策略</a><a class="btn primary" href="product-create.html">新增商品</a></div>
+        <table>
+          <thead><tr><th>商品编码</th><th>商品名称</th><th>分类</th><th>规格</th><th>销售价</th><th>采购价</th><th>安全库存</th><th>状态</th><th>操作</th></tr></thead>
+          <tbody>
+            <tr><td>P10001</td><td>A商品</td><td>成品</td><td>标准款 / 12件装</td><td>¥120</td><td>¥85</td><td>30</td><td><span class="status s-done">启用</span></td><td><a class="link" href="product-detail.html">详情</a> / <a class="link" href="product-edit.html">编辑</a> / <a class="link" href="product-inventory-link.html">库存关联</a></td></tr>
+            <tr><td>P10008</td><td>H商品</td><td>辅料</td><td>散装 / 500g</td><td>¥68</td><td>¥41</td><td>80</td><td><span class="status s-pass">在售</span></td><td><a class="link" href="product-detail.html">详情</a> / <a class="link" href="product-edit.html">编辑</a> / <a class="link" href="product-price-strategy.html">价格策略</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-新建销售订单</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">销售管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <div class="nav-group">
+          <div class="nav-parent active">销售管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="sales.html">销售总览</a>
+            <a href="sales-orders-list.html">销售订单列表</a>
+            <a href="sales-outbound-list.html">出库任务</a>
+            <a href="sales-shortage-list.html">缺货订单</a>
+            <a href="sales-records.html">历史订单</a>
+          </div>
+        </div>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main"><div class="breadcrumb"><span>销售管理</span><span>/</span><span>新建销售订单</span></div><div class="topbar"><div><div class="title">新建销售订单</div><div class="muted">支持客户带出、库存校验、缺货提示与审批提交。</div></div><div class="toolbar"><a class="btn ghost" href="profile.html">张三 / 销售主管</a><a class="btn ghost" href="login.html">退出登录</a></div></div><section class="panel"><div class="section-title">基础信息</div><div class="grid grid-3"><div class="field"><label>客户名称</label><input class="input" value="XX贸易公司" /></div><div class="field"><label>销售员</label><input class="input" value="张三" /></div><div class="field"><label>结算方式</label><input class="input" value="月结30天" /></div><div class="field"><label>收货联系人</label><input class="input" value="王经理" /></div><div class="field"><label>联系电话</label><input class="input" value="13800000000" /></div><div class="field"><label>交货日期</label><div class="date-picker"><div><div class="value">2026-05-09</div></div><div class="icon">📅</div></div></div></div></section><section class="panel"><div class="panel-head"><div class="section-title">商品明细</div><a class="link" href="product-picker.html">选择商品</a></div><table><thead><tr><th>商品编码</th><th>商品名称</th><th>数量</th><th>单价</th><th>金额</th><th>库存状态</th></tr></thead><tbody><tr><td>P10001</td><td>A商品</td><td>10</td><td>¥120</td><td>¥1,200</td><td><span class="status s-done">库存充足</span></td></tr><tr><td>P10002</td><td>B商品</td><td>30</td><td>¥380</td><td>¥11,400</td><td><span class="status s-reject">库存不足</span></td></tr></tbody></table><div class="note info" style="margin-top:14px">商品 B 可联动采购申请，支持从缺货建议直接补货。</div><div class="actions" style="margin-top:14px"><a class="btn secondary" href="sales.html">返回销售总览</a><a class="btn ghost" href="demo-flow.html">查看演示链路</a><a class="btn secondary" href="sales-draft-saved.html">保存草稿</a><a class="btn primary" href="sales-submit-success.html">提交审批</a></div></section></main>
+  </div>
+</body>
+</html>

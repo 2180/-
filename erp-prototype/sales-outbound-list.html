@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-出库任务</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">销售管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <div class="nav-group">
+          <div class="nav-parent active">销售管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="sales.html">销售总览</a>
+            <a href="sales-orders-list.html">销售订单列表</a>
+            <a href="sales-outbound-list.html" class="active">出库任务</a>
+            <a href="sales-shortage-list.html">缺货订单</a>
+            <a href="sales-records.html">历史订单</a>
+          </div>
+        </div>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main"><div class="breadcrumb"><span>销售管理</span><span>/</span><span>出库任务</span></div><div class="topbar"><div><div class="title">出库任务</div><div class="muted">集中查看待拣货、待复核、部分出库和异常出库任务。</div></div><div class="toolbar"><a class="btn ghost" href="profile.html">张三 / 销售主管</a><a class="btn ghost" href="login.html">退出登录</a></div></div><section class="panel"><div class="panel-head"><div class="section-title">出库任务列表</div><div class="muted">按出库单、来源订单、客户和执行状态查看当前任务。</div></div><table><thead><tr><th>出库单号</th><th>来源订单</th><th>客户</th><th>应出数量</th><th>实出数量</th><th>状态</th><th>操作</th></tr></thead><tbody><tr><td>CK250001</td><td>SO250001</td><td>XX贸易公司</td><td>40</td><td>22</td><td><span class="status s-part">部分出库</span></td><td><a class="link" href="sales-outbound-detail.html">查看详情</a></td></tr><tr><td>CK250007</td><td>SO250026</td><td>北方零售</td><td>18</td><td>0</td><td><span class="status s-pending">待拣货</span></td><td><a class="link" href="sales-outbound-detail.html">处理任务</a></td></tr></tbody></table></section></main>
+  </div>
+</body>
+</html>

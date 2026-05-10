@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-采购订单详情</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">采购管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <div class="nav-group">
+          <div class="nav-parent active">采购管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="purchase.html">采购总览</a>
+            <a href="purchase-requests-list.html">采购申请列表</a>
+            <a href="purchase-orders-list.html">采购订单列表</a>
+            <a href="purchase-records.html">收货任务</a>
+            <a href="purchase-exception-list.html">收货异常</a>
+          </div>
+        </div>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>采购管理</span><span>/</span><span>采购订单详情</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">采购订单详情</div>
+          <div class="muted">统一查看采购头信息、执行状态、到货进度、收货异常和供应协同动作。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="detail-header">
+          <div class="detail-title">
+            <div><strong style="font-size:20px">CG250001</strong><span class="muted"> / 缺货补货采购单</span></div>
+            <div class="detail-tags">
+              <span class="status s-pass">审批通过</span>
+              <span class="status s-pass">已下单</span>
+              <span class="status s-part">部分到货</span>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="btn secondary" href="purchase.html">返回采购总览</a>
+            <a class="btn secondary" href="supplier-master.html">供应商档案</a>
+            <a class="btn secondary" href="purchase-send-success.html">下发供应商</a>
+            <a class="btn secondary" href="inventory-source-purchase.html">查看入库来源</a>
+            <a class="btn primary" href="purchase-receipt-detail.html">查看收货详情</a>
+            <a class="btn primary" href="receipt-exception.html">处理异常收货</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">采购流程状态</div><div class="muted">从申请到到货入库的完整执行过程。</div></div>
+        <div class="flow-steps">
+          <div class="flow-step done"><span class="flow-dot"></span>申请创建</div>
+          <div class="flow-step done"><span class="flow-dot"></span>审批通过</div>
+          <div class="flow-step done"><span class="flow-dot"></span>采购下单</div>
+          <div class="flow-step active"><span class="flow-dot"></span>部分到货</div>
+          <div class="flow-step"><span class="flow-dot"></span>异常处理</div>
+          <div class="flow-step"><span class="flow-dot"></span>待全部入库</div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><div class="section-title">采购关键信息</div></div>
+        <div class="detail-meta-grid">
+          <div class="detail-meta-item"><div class="label">供应商</div><div class="value">华源包装</div></div>
+          <div class="detail-meta-item"><div class="label">下单日期</div><div class="value">2026-05-06 15:10</div></div>
+          <div class="detail-meta-item"><div class="label">采购负责人</div><div class="value">周凯</div></div>
+          <div class="detail-meta-item"><div class="label">采购金额</div><div class="value">¥18,600</div></div>
+          <div class="detail-meta-item"><div class="label">关联销售单</div><div class="value">SO250001</div></div>
+          <div class="detail-meta-item"><div class="label">预计到货</div><div class="value">2026-05-09</div></div>
+          <div class="detail-meta-item"><div class="label">账期方式</div><div class="value">月结 45 天</div></div>
+          <div class="detail-meta-item"><div class="label">当前阻塞点</div><div class="value">部分商品未全部到货</div></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

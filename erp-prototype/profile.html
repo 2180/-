@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-个人中心</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">个人中心</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html" class="active">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>首页</span><span>/</span><span>个人中心</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">个人中心</div>
+          <div class="muted">统一查看个人账号信息、角色权限、通知偏好、登录安全和常用业务配置。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+      <section class="panel"><div class="detail-header"><div class="detail-title"><div><strong style="font-size:22px;">张三</strong><span class="muted"> / 销售主管</span></div><div class="detail-tags"><span class="status s-done">账号正常</span><span class="status s-pass">已绑定组织</span><span class="status s-part">开启审批通知</span></div></div><div class="actions"><a class="btn secondary" href="approval.html">我的待审</a><a class="btn secondary" href="sales.html">我的销售订单</a><a class="btn primary" href="generic-edit.html">编辑资料</a></div></div></section><section class="panel"><div class="panel-head"><div class="section-title">账号关键信息</div></div><div class="detail-meta-grid"><div class="detail-meta-item"><div class="label">账号</div><div class="value">zhangsan@erp-demo.com</div></div><div class="detail-meta-item"><div class="label">姓名</div><div class="value">张三</div></div><div class="detail-meta-item"><div class="label">所属组织</div><div class="value">华东业务中心</div></div><div class="detail-meta-item"><div class="label">当前角色</div><div class="value">销售主管</div></div><div class="detail-meta-item"><div class="label">手机号</div><div class="value">138****0000</div></div><div class="detail-meta-item"><div class="label">邮箱</div><div class="value">zhangsan@erp-demo.com</div></div><div class="detail-meta-item"><div class="label">最近登录</div><div class="value">2026-05-08 19:58</div></div><div class="detail-meta-item"><div class="label">登录设备</div><div class="value">Chrome / Windows</div></div></div></section></main>
+  </div>
+</body>
+</html>

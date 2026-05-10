@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-库存详情</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">库存管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <div class="nav-group">
+          <div class="nav-parent active">库存管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="inventory.html">库存总览</a>
+            <a href="inventory-by-warehouse.html">仓库汇总</a>
+            <a href="inventory-warning.html">库存预警</a>
+            <a href="inventory-flow-detail.html">库存流水</a>
+            <a href="inventory-freeze-records.html">冻结记录</a>
+            <a href="inventory-transfer-list.html">调拨任务</a>
+            <a href="inventory-adjust-list.html">调整任务</a>
+            <a href="inventory-count-list.html">盘点任务</a>
+          </div>
+        </div>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main"><div class="breadcrumb"><span>库存管理</span><span>/</span><span>库存详情</span></div><div class="topbar"><div><div class="title">库存详情</div><div class="muted">统一查看商品在指定仓库的库存结构、业务来源、风险状态和处理动作。</div></div><div class="toolbar"><a class="btn ghost" href="profile.html">张三 / 销售主管</a><a class="btn ghost" href="login.html">退出登录</a></div></div><section class="panel"><div class="detail-header"><div class="detail-title"><div><strong style="font-size:20px">P10002 / B商品</strong><span class="muted"> / 上海仓库存详情</span></div><div class="detail-tags"><span class="status s-pending">低库存</span><span class="status s-reject">影响销售</span><span class="status s-part">存在在途库存</span></div></div><div class="actions"><a class="btn secondary" href="inventory.html">返回库存总览</a><a class="btn secondary" href="inventory-flow-detail.html">查看库存流水</a><a class="btn secondary" href="inventory-warning.html">查看预警</a><a class="btn secondary" href="inventory-source-sales.html">查看销售占用</a><a class="btn primary" href="inventory-transfer-create.html">发起调拨</a><a class="btn primary" href="inventory-adjust.html">发起库存调整</a></div></div></section><section class="panel"><div class="panel-head"><div class="section-title">库存状态流程</div><div class="muted">从库存现状到问题处理的业务判断路径。</div></div><div class="flow-steps"><div class="flow-step done"><span class="flow-dot"></span>库存已统计</div><div class="flow-step done"><span class="flow-dot"></span>销售已占用</div><div class="flow-step active"><span class="flow-dot"></span>库存预警</div><div class="flow-step"><span class="flow-dot"></span>补货处理中</div><div class="flow-step"><span class="flow-dot"></span>库存恢复</div></div></section><section class="panel"><div class="panel-head"><div class="section-title">库存关键信息</div></div><div class="detail-meta-grid"><div class="detail-meta-item"><div class="label">商品编码</div><div class="value">P10002</div></div><div class="detail-meta-item"><div class="label">商品名称</div><div class="value">B商品</div></div><div class="detail-meta-item"><div class="label">仓库</div><div class="value">上海仓</div></div><div class="detail-meta-item"><div class="label">安全库存</div><div class="value">30</div></div><div class="detail-meta-item"><div class="label">统计时间</div><div class="value">2026-05-08 19:35</div></div><div class="detail-meta-item"><div class="label">采购在途</div><div class="value">20</div></div><div class="detail-meta-item"><div class="label">销售占用</div><div class="value">10</div></div><div class="detail-meta-item"><div class="label">当前风险</div><div class="value">可用库存不足</div></div></div></section><section class="panel"><div class="panel-head"><div class="section-title">库存结构明细</div></div><table><thead><tr><th>指标</th><th>数量</th><th>说明</th><th>操作</th></tr></thead><tbody><tr><td>现有库存</td><td>32</td><td>账面实时结存</td><td><a class="link" href="inventory-flow-detail.html">查看流水</a></td></tr><tr><td>可用库存</td><td>12</td><td>可用于销售 / 调拨</td><td><a class="link" href="inventory-available-detail.html">查看明细</a></td></tr><tr><td>预占库存</td><td>10</td><td>被销售订单占用</td><td><a class="link" href="inventory-source-sales.html">查看来源</a></td></tr><tr><td>在途库存</td><td>20</td><td>采购 / 调拨未完成</td><td><a class="link" href="inventory-transit-detail.html">查看在途</a></td></tr><tr><td>冻结库存</td><td>10</td><td>异常 / 质检锁定</td><td><a class="link" href="inventory-freeze-records.html">查看冻结</a></td></tr></tbody></table></section></main>
+  </div>
+</body>
+</html>

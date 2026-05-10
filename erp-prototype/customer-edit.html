@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-编辑客户</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">客户管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <a href="inventory.html">库存管理</a>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html" class="active">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+        <a href="sitemap.html">总导航页</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>客户管理</span><span>/</span><span>编辑客户</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">编辑客户</div>
+          <div class="muted">维护客户联系人、账期、信用额度、收货地址和业务标签。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="customer-detail.html">取消编辑</a>
+          <a class="btn primary" href="customer-detail.html">保存变更</a>
+        </div>
+      </div>
+
+      <section class="panel">
+        <div class="grid grid-4">
+          <div class="field"><label>客户编码</label><input class="input" value="C00018" /></div>
+          <div class="field"><label>客户名称</label><input class="input" value="华东联合商贸有限公司" /></div>
+          <div class="field"><label>客户等级</label><input class="input" value="A 级" /></div>
+          <div class="field"><label>合作状态</label><input class="input" value="合作中" /></div>
+          <div class="field"><label>联系人</label><input class="input" value="王经理" /></div>
+          <div class="field"><label>联系电话</label><input class="input" value="13800001234" /></div>
+          <div class="field"><label>结算方式</label><input class="input" value="月结30天" /></div>
+          <div class="field"><label>信用额度</label><input class="input" value="3000000" /></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="grid grid-3">
+          <div class="field"><label>所属区域</label><input class="input" value="华东" /></div>
+          <div class="field"><label>销售负责人</label><input class="input" value="张三" /></div>
+          <div class="field"><label>默认仓配方式</label><input class="input" value="区域仓发货" /></div>
+        </div>
+        <div class="field" style="margin-top:14px"><label>收货地址</label><input class="input" value="上海市闵行区申滨路88号" /></div>
+        <div class="note success" style="margin-top:14px">客户主数据变更后，将同步影响报价、销售订单、回款跟踪和风控审批。</div>
+        <div class="actions" style="margin-top:14px">
+          <a class="btn secondary" href="customer-master.html">返回客户列表</a>
+          <a class="btn ghost" href="history-orders.html">查看历史订单</a>
+          <a class="btn primary" href="customer-detail.html">保存并查看详情</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

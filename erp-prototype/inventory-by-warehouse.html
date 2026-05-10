@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP原型站点-仓库汇总</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">ERP Prototype</div>
+      <div class="sub">库存管理</div>
+      <div class="nav-title">页面导航</div>
+      <nav class="nav">
+        <a href="index.html">首页 / 工作台</a>
+        <a href="sales.html">销售管理</a>
+        <a href="purchase.html">采购管理</a>
+        <div class="nav-group">
+          <div class="nav-parent active">库存管理 <span class="nav-caret">▾</span></div>
+          <div class="subnav">
+            <a href="inventory.html">库存总览</a>
+            <a href="inventory-by-warehouse.html" class="active">仓库汇总</a>
+            <a href="inventory-warning.html">库存预警</a>
+            <a href="inventory-flow-detail.html">库存流水</a>
+            <a href="inventory-freeze-records.html">冻结记录</a>
+            <a href="inventory-transfer-list.html">调拨任务</a>
+            <a href="inventory-adjust-list.html">调整任务</a>
+            <a href="inventory-count-list.html">盘点任务</a>
+          </div>
+        </div>
+        <a href="product-master.html">商品管理</a>
+        <a href="customer-master.html">客户管理</a>
+        <a href="supplier-master.html">供应商管理</a>
+        <a href="reports.html">报表中心</a>
+        <a href="approval.html">审批中心</a>
+        <a href="profile.html">个人中心</a>
+        <a href="demo-flow.html">Demo演示链路</a>
+        <a href="interaction-details.html">交互细节</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="breadcrumb"><span>库存管理</span><span>/</span><span>仓库汇总</span></div>
+      <div class="topbar">
+        <div>
+          <div class="title">仓库汇总</div>
+          <div class="muted">按仓库维度查看库存余额、预警数量和在途情况。</div>
+        </div>
+        <div class="toolbar">
+          <a class="btn ghost" href="profile.html">张三 / 销售主管</a>
+          <a class="btn ghost" href="login.html">退出登录</a>
+        </div>
+      </div>
+      <section class="panel">
+        <table>
+          <thead>
+            <tr>
+              <th>仓库</th>
+              <th>库存商品数</th>
+              <th>低库存商品</th>
+              <th>冻结库存</th>
+              <th>在途库存</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>上海仓</td><td>126</td><td>8</td><td>10</td><td>20</td></tr>
+            <tr><td>华东仓</td><td>94</td><td>6</td><td>80</td><td>0</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
